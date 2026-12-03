@@ -807,6 +807,8 @@ flowchart LR
 <a id="license"></a>
 ## 📄 16. 라이선스와 자료 권리
 
+[저작권 및 이용 허락 안내](COPYRIGHT.md)
+
 개인 포트폴리오 프로젝트로, 오픈소스 라이선스를 두지 않았습니다. `src/img`의 작품 이미지는 각 작가와 소장처, `src/report`의 보고서는 각 발행 기관에 권리가 있습니다. 지구본 육지 경계는 Natural Earth(퍼블릭 도메인) 데이터를 썼습니다.
 
 <div align="center">
